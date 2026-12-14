@@ -30,8 +30,8 @@ jobs:
 
       - name: Build and run unit tests
         run: |
-          xcodebuild test \
-            -project TubePlus.xcodeproj \
-            -scheme TubePlus \
-            -destination 'platform=iOS Simulator,name=iPhone 16' \
-            CODE_SIGNING_ALLOWED=NO
+xcodebuild test \
+  -project TubePlus.xcodeproj \
+  -scheme TubePlus \
+  -destination 'platform=iOS Simulator,name=iPhone 18 Pro' \
+  CODE_SIGNING_ALLOWED=NO
